@@ -1,0 +1,20 @@
+{
+  "name": "humansync-recreation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts Humansync out/final.mp4",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.508",
+    "@remotion/cli": "4.0.508"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.1",
+    "typescript": "5.5.4"
+  }
+}
